@@ -1,0 +1,1 @@
+A Machine Learning regression model built with Python and Scikit-Learn to predict employee salaries based on scaled features, achieving an R² score of 0.88.
