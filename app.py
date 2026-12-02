@@ -74,7 +74,7 @@ def load_assets():
     model = joblib.load("linear_regression_model.joblib")
     encoder = joblib.load("encoder.joblib")
     scaler = joblib.load("scaler.joblib")
-    df = pd.read_csv("salary/Employee_Salaries.csv")
+    df = pd.read_csv("Employee_Salaries.csv")
     return model, encoder, scaler, df
 
 model, encoder, scaler, df = load_assets()
